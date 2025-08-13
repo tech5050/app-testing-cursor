@@ -11,7 +11,8 @@ import tempfile
 from datetime import datetime
 import sys
 import os
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+current_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, current_dir)
 
 from utils.ai_service import ai_service
 from utils.ai_config import get_available_models

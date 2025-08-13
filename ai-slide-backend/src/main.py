@@ -9,8 +9,9 @@ from flask_cors import CORS
 import os
 import sys
 
-# Add src directory to path for imports
-sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+# Add parent directory to Python path for imports
+current_dir = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, current_dir)
 
 from routes.slides import slides_bp
 from routes.user import user_bp
